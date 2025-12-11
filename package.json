@@ -1,6 +1,6 @@
 {
   "devDependencies": {
-    "@fullhuman/postcss-purgecss": "^6.0.0",
+    "@fullhuman/postcss-purgecss": "^7.0.2",
     "@types/node": "^22.9.0",
     "knip": "^5.37.0",
     "postcss-cli": "^11.0.0",
